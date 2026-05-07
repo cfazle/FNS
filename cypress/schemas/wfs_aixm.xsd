@@ -1,0 +1,50 @@
+<?xml version="1.0"?>
+<!--
+  This schema acts as a top-level entry point for validating a WFS 2.0 FeatureCollection
+  that contains AIXM 5.1.1 features.
+-->
+<xs:schema xmlns:xs="http://www.w3.org/2001/XMLSchema"
+           xmlns:wfs="http://www.opengis.net/wfs/2.0"
+           xmlns:gml="http://www.opengis.net/gml/3.2"
+           targetNamespace="http://www.opengis.net/wfs/2.0"
+           elementFormDefault="qualified">
+
+  <!-- Import GML - required for geometry types -->
+  <xs:import namespace="http://www.opengis.net/gml/3.2"
+             schemaLocation="./fns2.0_xsds/gml.xsd"/>
+
+  <!-- Import XLink - required by AIXM schemas -->
+  <xs:import namespace="http://www.w3.org/1999/xlink"
+             schemaLocation="./fns2.0_xsds/xlink/xlinks.xsd"/>
+
+  <!-- Import the AIXM 5.1 Event/Temporality extension schema -->
+  <xs:import namespace="http://www.aixm.aero/schema/5.1/event"
+             schemaLocation="./fns2.0_xsds/event/Event_Features.xsd"/>
+
+  <!-- Import the FAA FNSE (Federal NOTAM System Extensions - Event extensions) schema -->
+  <xs:import namespace="http://www.aixm.aero/schema/5.1/extensions/FAA/FNSE"
+             schemaLocation="./fns2.0_xsds/extensions/FAA/FNSE/FNSE_Features.xsd"/>
+
+  <!-- Import the FAA FNS (Federal NOTAM System - Feature extensions) schema -->
+  <xs:import namespace="urn:us.gov.dot.faa.aim.fns"
+             schemaLocation="./fns2.0_xsds/extensions/FAA/FNS/FNS_Features.xsd"/>
+
+  <!-- Import the AIXM 5.1 message schema -->
+  <xs:import namespace="http://www.aixm.aero/schema/5.1/message"
+             schemaLocation="./fns2.0_xsds/AIXM_BasicMessage.xsd"/>
+
+  <!-- Import the main AIXM 5.1 Features schema -->
+  <xs:import namespace="http://www.aixm.aero/schema/5.1"
+             schemaLocation="./fns2.0_xsds/AIXM_Features.xsd"/>
+
+  <!-- Define WFS 2.0 FeatureCollection element -->
+  <xs:element name="FeatureCollection">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:any namespace="##other" processContents="lax" minOccurs="0" maxOccurs="unbounded"/>
+      </xs:sequence>
+      <xs:anyAttribute processContents="lax"/>
+    </xs:complexType>
+  </xs:element>
+
+</xs:schema>

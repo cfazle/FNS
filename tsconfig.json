@@ -1,0 +1,43 @@
+{
+  "compilerOptions": {
+    "target": "ES2022",
+    "module": "NodeNext",
+    "moduleResolution": "NodeNext",
+    
+    "esModuleInterop": true,
+    "allowSyntheticDefaultImports": true,
+    "resolveJsonModule": true,
+    "strict": true,
+    "forceConsistentCasingInFileNames": true,
+    "skipLibCheck": true,
+    "incremental": true,
+    "baseUrl": ".",
+    "paths": {
+      "@/*": ["report-dashboard/src/*"]
+    },
+    "types": ["cypress", "node"],
+    "lib": ["dom", "dom.iterable", "esnext"],
+    "allowJs": true,
+    "noEmit": true,
+    "isolatedModules": true,
+    "jsx": "preserve",
+    "plugins": [
+      { "name": "next" }
+    ]
+  },
+"include": [
+  "cypress",
+  "cypress.config.ts",
+  "cypress/e2e/**/*.cy.ts",
+  "runAllEnvs.js",
+  "report-dashboard/**/*",
+  "src",
+  "types",
+  ".next/types/**/*.ts"
+],
+
+  "exclude": ["node_modules"]
+}
+
+
+

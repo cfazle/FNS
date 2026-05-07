@@ -1,0 +1,256 @@
+{
+  "results": [
+    {
+      "runId": "1774972392784-ccr.spec.cy.ts",
+      "timestamp": "2026-03-31T15:53:12.784Z",
+      "environment": "FQT",
+      "browserName": "unknown",
+      "cypressVersion": "unknown",
+      "totalTests": 0,
+      "passed": 0,
+      "failed": 1,
+      "duration": 0,
+      "avgDuration": 0,
+      "testResults": [],
+      "specs": [
+        "ccr.spec.cy.ts"
+      ]
+    },
+    {
+      "runId": "1774972631757-niws.spec.cy.ts",
+      "timestamp": "2026-03-31T15:57:11.757Z",
+      "environment": "FQT",
+      "browserName": "unknown",
+      "cypressVersion": "unknown",
+      "totalTests": 0,
+      "passed": 0,
+      "failed": 1,
+      "duration": 0,
+      "avgDuration": 0,
+      "testResults": [],
+      "specs": [
+        "niws.spec.cy.ts"
+      ]
+    },
+    {
+      "runId": "1774972892651",
+      "timestamp": "2026-03-31T16:01:32.651Z",
+      "environment": "FQT",
+      "browserName": "unknown",
+      "cypressVersion": "unknown",
+      "totalTests": 12,
+      "passed": 12,
+      "failed": 0,
+      "duration": 2201,
+      "avgDuration": 183.41666666666666,
+      "testResults": [
+        {
+          "title": "AIDAP API — Test Cases (Numbered) Test Case 1: Fetch NOTAMs for JFK",
+          "state": "passed",
+          "duration": 0,
+          "reason": "N/A",
+          "file": "aidap.spec.cy.ts"
+        },
+        {
+          "title": "AIDAP API — Test Cases (Numbered) Test Case 2: Multiple account_id values",
+          "state": "passed",
+          "duration": 0,
+          "reason": "N/A",
+          "file": "aidap.spec.cy.ts"
+        },
+        {
+          "title": "AIDAP API — Test Cases (Numbered) Test Case 3: type=D with active=y",
+          "state": "passed",
+          "duration": 0,
+          "reason": "N/A",
+          "file": "aidap.spec.cy.ts"
+        },
+        {
+          "title": "AIDAP API — Test Cases (Numbered) Test Case 4: Invalid credentials",
+          "state": "passed",
+          "duration": 0,
+          "reason": "N/A",
+          "file": "aidap.spec.cy.ts"
+        },
+        {
+          "title": "AIDAP API — Test Cases (Numbered) Test Case 5: Negative — Missing account_id",
+          "state": "passed",
+          "duration": 0,
+          "reason": "N/A",
+          "file": "aidap.spec.cy.ts"
+        },
+        {
+          "title": "AIDAP API — Test Cases (Numbered) Test Case 6: Negative — Empty account_id",
+          "state": "passed",
+          "duration": 0,
+          "reason": "N/A",
+          "file": "aidap.spec.cy.ts"
+        },
+        {
+          "title": "AIDAP API — Test Cases (Numbered) Test Case 7: Negative — Invalid characters",
+          "state": "passed",
+          "duration": 0,
+          "reason": "N/A",
+          "file": "aidap.spec.cy.ts"
+        },
+        {
+          "title": "AIDAP API — Test Cases (Numbered) Test Case 8: Negative — Invalid type",
+          "state": "passed",
+          "duration": 0,
+          "reason": "N/A",
+          "file": "aidap.spec.cy.ts"
+        },
+        {
+          "title": "AIDAP API — Test Cases (Numbered) Test Case 9: Negative — Invalid active",
+          "state": "passed",
+          "duration": 0,
+          "reason": "N/A",
+          "file": "aidap.spec.cy.ts"
+        },
+        {
+          "title": "AIDAP API — Test Cases (Numbered) Test Case 10: Negative — Empty body",
+          "state": "passed",
+          "duration": 0,
+          "reason": "N/A",
+          "file": "aidap.spec.cy.ts"
+        },
+        {
+          "title": "AIDAP API — Test Cases (Numbered) Test Case 11: Negative — Missing uid",
+          "state": "passed",
+          "duration": 0,
+          "reason": "N/A",
+          "file": "aidap.spec.cy.ts"
+        },
+        {
+          "title": "AIDAP API — Test Cases (Numbered) Test Case 12: Negative — Missing password",
+          "state": "passed",
+          "duration": 0,
+          "reason": "N/A",
+          "file": "aidap.spec.cy.ts"
+        }
+      ],
+      "specs": [
+        "aidap.spec.cy.ts"
+      ]
+    },
+    {
+      "runId": "1774973157601-nms-api.spec.cy.ts",
+      "timestamp": "2026-03-31T16:05:57.601Z",
+      "environment": "FQT",
+      "browserName": "unknown",
+      "cypressVersion": "unknown",
+      "totalTests": 0,
+      "passed": 0,
+      "failed": 1,
+      "duration": 0,
+      "avgDuration": 0,
+      "testResults": [],
+      "specs": [
+        "nms-api.spec.cy.ts"
+      ]
+    },
+    {
+      "runId": "1774973417221-xml-query.spec.cy.ts",
+      "timestamp": "2026-03-31T16:10:17.221Z",
+      "environment": "FQT",
+      "browserName": "unknown",
+      "cypressVersion": "unknown",
+      "totalTests": 0,
+      "passed": 0,
+      "failed": 1,
+      "duration": 0,
+      "avgDuration": 0,
+      "testResults": [],
+      "specs": [
+        "xml-query.spec.cy.ts"
+      ]
+    },
+    {
+      "runId": "1774973659630-nds.spec.cy.ts",
+      "timestamp": "2026-03-31T16:14:19.630Z",
+      "environment": "FQT",
+      "browserName": "unknown",
+      "cypressVersion": "unknown",
+      "totalTests": 0,
+      "passed": 0,
+      "failed": 1,
+      "duration": 0,
+      "avgDuration": 0,
+      "testResults": [],
+      "specs": [
+        "nds.spec.cy.ts"
+      ]
+    },
+    {
+      "runId": "1774973936293-tfr-api.spec.cy.ts",
+      "timestamp": "2026-03-31T16:18:56.293Z",
+      "environment": "FQT",
+      "browserName": "unknown",
+      "cypressVersion": "unknown",
+      "totalTests": 0,
+      "passed": 0,
+      "failed": 1,
+      "duration": 0,
+      "avgDuration": 0,
+      "testResults": [],
+      "specs": [
+        "tfr-api.spec.cy.ts"
+      ]
+    },
+    {
+      "runId": "1774974174771-ccr.spec.cy.ts",
+      "timestamp": "2026-03-31T16:22:54.771Z",
+      "environment": "STAGING",
+      "browserName": "unknown",
+      "cypressVersion": "unknown",
+      "totalTests": 0,
+      "passed": 0,
+      "failed": 1,
+      "duration": 0,
+      "avgDuration": 0,
+      "testResults": [],
+      "specs": [
+        "ccr.spec.cy.ts"
+      ]
+    }
+  ],
+  "recentActivity": [],
+  "cypressInfo": {
+    "browser": "unknown",
+    "cypressVersion": "unknown"
+  },
+  "envSummary": {
+    "FQT": {
+      "runs": 7,
+      "tests": 12,
+      "passes": 12,
+      "failures": 6,
+      "pending": 0,
+      "duration": 2201,
+      "passRate": "100.0",
+      "avgDuration": "183.4"
+    },
+    "STAGING": {
+      "runs": 1,
+      "tests": 0,
+      "passes": 0,
+      "failures": 1,
+      "pending": 0,
+      "duration": 0,
+      "passRate": "0.0",
+      "avgDuration": "0.0"
+    }
+  },
+  "stats": {
+    "runs": 8,
+    "tests": 12,
+    "passes": 12,
+    "failures": 7,
+    "pending": 0,
+    "duration": 2201
+  },
+  "totalTests": 12,
+  "passRate": "100.0",
+  "avgDuration": "183.4",
+  "updatedAt": "2026-03-31T16:22:54.772Z"
+}
